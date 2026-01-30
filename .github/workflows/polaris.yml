@@ -25,8 +25,8 @@ jobs:
         polaris_assessment_types: 'SAST'
         polaris_test_sast_type: 'SAST-FULL'
         polaris_test_sast_location: 'local'
-        polaris_application_name: pkumarb-github
-        polaris_project_name: local-scan
+        polaris_application_name: ssk-webgoat-local
+        polaris_project_name: ssk-github
         polaris_prComment_enabled: 'true'
         polaris_reports_sarif_create: 'true'
         polaris_upload_sarif_report: 'true'
